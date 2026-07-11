@@ -93,6 +93,3 @@ The project deploys cleanly to Vercel:
 ```bash
 vercel deploy
 ```
-
-No environment variables are required for the base site.
-# Portfolio-Chitrangi-
